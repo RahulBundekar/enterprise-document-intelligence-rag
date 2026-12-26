@@ -1,0 +1,38 @@
+# API
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# RAG / LLM
+langchain
+langchain-community
+langchain-huggingface
+
+# Vector database
+qdrant-client
+
+# Embeddings
+sentence-transformers
+
+# Document processing
+pymupdf
+unstructured
+
+# Sparse retrieval
+rank-bm25
+
+# Configuration
+python-dotenv
+
+# HTTP
+httpx
+requests
+
+# UI
+gradio
+
+# Testing
+pytest
+pytest-asyncio
+python-multipart
